@@ -1,0 +1,16 @@
+veg-manchow-soup.webp | 768px | q86 | 97.0 KB
+cream-of-tomato-soup.webp | 768px | q90 | 92.6 KB
+veg-hot-sour-soup.webp | 768px | q82 | 97.0 KB
+lemon-coriander-soup.webp | 768px | q86 | 94.0 KB
+veg-sweet-corn-soup.webp | 768px | q90 | 97.5 KB
+chicken-manchow-soup.webp | 768px | q80 | 97.8 KB
+chicken-hot-sour-soup.webp | 768px | q82 | 96.0 KB
+chicken-sweet-corn-soup.webp | 768px | q90 | 90.9 KB
+green-salad.webp | 700px | q78 | 98.6 KB
+fruit-salad.webp | 768px | q84 | 98.7 KB
+onion-cucumber-salad.webp | 768px | q86 | 94.0 KB
+plain-curd.webp | 768px | q90 | 55.0 KB
+boondi-raita.webp | 768px | q84 | 96.7 KB
+veg-raita.webp | 768px | q82 | 95.1 KB
+fruit-raita.webp | 768px | q88 | 95.2 KB
+buttermilk.webp | 768px | q90 | 63.7 KB
